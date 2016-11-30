@@ -46,7 +46,7 @@ Abra _http://localhost:3000/ideas_ no seu navegador.
 
 ## Passo 3: Design
 
-Nossa app apresenta um design bem pobre por enquanto. Vamos providenciar melhorias nesse visual. Vamos usar o projeto Twitter Bootstrap para estilizar de uma maneira fácil nossa app.
+Nossa app apresenta um design bem pobre por enquanto. Vamos providenciar melhorias nesse visual. Vamos usar o projeto **[Twitter Bootstrap](http://getbootstrap.com/)** para estilizar de uma maneira fácil nossa app.
 
 Abra `app/views/layouts/application.html.erb` no seu editor de texto e acima da linha:
 
