@@ -104,5 +104,5 @@ e, antes da tag de fechamento `</body>` acrescente:
 Agora vamos alterar a estilização da tabela ideas. Abra `app/assets/stylesheets/application.css` e no final acrescente:
 
 ```
-
+body { padding-top: 70px; }
 ```
