@@ -1,9 +1,13 @@
 # Desenvolva sua primeira aplicação
 
+
+
 ## Introdução: Conhecendo as ferramentas
 
 Editores de texto: Sublime Text, Komodo Edit, Vim, Emacs e Gedit são alguns exemplos de editores de texto que você poderá usar para escrever códigos e editar arquivos.
+
 Terminal (conhecido como Command Prompt em Windows): é a interface onde você vai iniciar o servidor Rails e executar comandos.
+
 Navegador (web browser) (Firefox, Safari, Chrome): para visualizar sua aplicação.
 
 ## Passo 1: Criando a aplicação
@@ -13,8 +17,11 @@ Vamos criar uma aplicação Rails denominada railsgirls.
 Para começar vamos abrir o terminal:
 
 Mac OS X: Abra Spotlight, digite Terminal e clique na aplicação Terminal.
+
 Windows: Clique Start e procure Command Prompt clique Command Prompt with Ruby on Rails.
+
 Linux (Ubuntu): Procure por Terminal no dash e clique Terminal.
+
 Em seguida digite os comandos mostrados a seguir no terminal:
 
 ```
@@ -70,27 +77,30 @@ por:
 </div>
 ```
 
-Vamos criar uma barra de navegação e um rodapé para nosso layout. No mesmo arquivo, logo após a tag de abertura <body> acrescente:
+Vamos criar uma barra de navegação e um rodapé para nosso layout. No mesmo arquivo, logo **após** a tag de abertura **`<body>`** acrescente:
 
 ```
-<div class="navbar navbar-fixed-top">
-  <div class="navbar-inner">
-    <div class="container">
-      <a class="brand" href="/">The Idea app</a>
-      <ul class="nav">
-        <li class="active"><a href="/ideas">Ideas</a></li>
-      </ul>
+<nav class="navbar navbar-default navbar-fixed-top">
+  <div class="container-fluid">
+    <div class="navbar-header">
+      <a class="navbar-brand" href="#">
+        Blog Rails Girls
+      </a>
     </div>
+    <ul class="nav navbar-nav">
+       <li class="active"><a href="/ideas">Ideias</a></li>
+     </ul>
   </div>
-</div>
+</nav>
 ```
 
 e, antes da tag de fechamento `</body>` acrescente:
  
 ```
 <footer>
+  <hr>
   <div class="container">
-    Rails Girls 2012
+    Rails Girls 2016
   </div>
 </footer>
 ```
